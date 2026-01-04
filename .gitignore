@@ -1,0 +1,78 @@
+# ======================
+# .NET build output
+# ======================
+bin/
+obj/
+out/
+
+# ======================
+# User-specific files
+# ======================
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ======================
+# Rider / VS / VS Code
+# ======================
+.vs/
+.idea/
+.vscode/
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs
+# ======================
+*.log
+logs/
+
+# ======================
+# Environment / secrets
+# ======================
+.env
+.env.*
+secrets/
+*.pfx
+*.key
+*.crt
+
+# ======================
+# ASP.NET Core
+# ======================
+appsettings.Development.json
+
+# ======================
+# Docker
+# ======================
+docker-compose.override.yml
+
+# ======================
+# Kubernetes
+# ======================
+kubeconfig
+*.kubeconfig
+
+# ======================
+# EF Core
+# ======================
+Migrations/*.Designer.cs
+
+
+# ======================
+# VS Code
+# ======================
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+!.vscode/extensions.json
+
+*.txt
+db-secrets.yaml
